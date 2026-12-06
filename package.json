@@ -1,0 +1,41 @@
+{
+  "name": "ses-dispatch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "npm run build && node --env-file-if-exists=.env server/index.js",
+    "dev": "vite --host 127.0.0.1",
+    "server": "node --env-file-if-exists=.env server/index.js",
+    "build": "vite build",
+    "test": "node --test server/*.test.js",
+    "db:migrate": "node --env-file-if-exists=.env server/migrate.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1178.0",
+    "@aws-sdk/client-sesv2": "^3.0.0",
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^0.468.0",
+    "multer": "^2.0.2",
+    "papaparse": "^5.5.3",
+    "parse5": "^8.1.1",
+    "pg": "^8.23.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "read-excel-file": "^6.0.0",
+    "sns-validator": "^0.3.6",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "vite": "^6.0.0"
+  }
+}

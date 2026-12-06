@@ -1,0 +1,9 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [{
+    "Sid": "ManageMarketingImagesOnly",
+    "Effect": "Allow",
+    "Action": ["s3:PutObject", "s3:DeleteObject"],
+    "Resource": "arn:aws:s3:::YOUR_IMAGE_BUCKET/campaign-images/*"
+  }]
+}
