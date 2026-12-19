@@ -120,8 +120,8 @@ The queue sends one person at a time. Explicit SES throttling errors retry up to
 ## Cost controls and EC2
 
 ```dotenv
-SEND_PER_SECOND=1
-DAILY_SEND_LIMIT=200
+SEND_PER_SECOND=10
+DAILY_SEND_LIMIT=1000
 ```
 
 DAILY_SEND_LIMIT counts application send attempts, including tests and retries, per UTC calendar day, across restarts. The application pauses when this or the SES quota is reached. This is not a free-tier allowance or hard AWS billing cap. New domains should increase volume only as their reputation supports it.
